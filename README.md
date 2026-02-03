@@ -11,12 +11,4 @@ acting as a DevOps engineer and technical owner:
 designing system architecture, reviewing application code,
 and owning CI/CD and deployment workflows.
 
-
-#### My stack
-- Linux (RHEL, Debian)
-- Docker, Kubernetes, Helm
-- ArgoCD, FluxCD
-- TeamCity (Kotlin DSL), Bitbucket, GitHub Actions
-- Ansible
-- ELK Stack, Zabbix
-- PostgreSQL, Redis
+**Open to collaboration!** 👀 [LinkedIn](https://www.linkedin.com/in/issvvv) | [Telegram](https://t.me/issvvv)
